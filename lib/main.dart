@@ -1,3 +1,4 @@
+import 'package:bookly_app/core/di/di.dart';
 import 'package:bookly_app/core/utils/app_routes.dart';
 import 'package:bookly_app/core/utils/app_strings.dart';
 import 'package:bookly_app/core/utils/app_theme.dart';
@@ -8,6 +9,7 @@ import 'package:material_ui/material_ui.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  configureDependencies();
   runApp(const BooklyApp());
 }
 
