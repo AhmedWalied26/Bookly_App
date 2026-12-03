@@ -4,7 +4,7 @@ import 'package:bookly_app/core/utils/app_strings.dart';
 import 'package:bookly_app/core/utils/app_theme.dart';
 import 'package:bookly_app/presentation/home/feature/views/book_detail_view.dart';
 import 'package:bookly_app/presentation/home/feature/views/home_view.dart';
-import 'package:bookly_app/presentation/splash/presentation/views/splash_view.dart';
+import 'package:bookly_app/presentation/splash/feature/views/splash_view.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {

@@ -1,5 +1,6 @@
 abstract class AppAssets {
-  static const String logo = 'assets/images/logo.svg';
+  static const String appLogo = 'assets/images/app_logo.png';
+  static const String booklyLogo = 'assets/images/bookly_logo.png';
   static const String profileImage = 'assets/images/profile.png';
   static const String icSearch = 'assets/icons/search.svg';
   static const String icStar = 'assets/icons/star.svg';
