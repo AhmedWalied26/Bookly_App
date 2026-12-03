@@ -1,10 +1,12 @@
 import 'package:material_ui/material_ui.dart';
+
 import 'app_colors.dart';
 import 'app_styles.dart';
 
 abstract class AppTheme {
   static ThemeData darkTheme = ThemeData(
     useMaterial3: true,
+    appBarTheme: AppBarTheme(scrolledUnderElevation: 0),
     brightness: Brightness.dark,
     scaffoldBackgroundColor: AppColors.darkNavy,
     colorScheme: const ColorScheme.dark(

@@ -38,12 +38,13 @@ dependencies:
   injectable: ^3.0.0
   get_it: ^9.3.0
   pretty_dio_logger: ^1.4.0
-  flutter_svg: ^2.3.0
+  flutter_svg: ^2.5.1
   flutter_bloc: ^9.1.1
   flutter_native_splash: ^2.4.8
   flutter_launcher_icons: ^0.14.4
   cached_network_image: ^4.0.0
   smart_empty_state: ^0.2.0
+  carousel_slider: ^5.1.2
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
