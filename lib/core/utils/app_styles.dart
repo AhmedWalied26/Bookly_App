@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
+
 import 'app_colors.dart';
 
 abstract class AppStyles {
@@ -72,6 +73,11 @@ abstract class AppStyles {
   static TextStyle regular14White = GoogleFonts.montserrat(
     fontWeight: FontWeight.w400,
     fontSize: 14,
+    color: AppColors.white,
+  );
+  static TextStyle regular18White = GoogleFonts.montserrat(
+    fontWeight: FontWeight.w400,
+    fontSize: 18,
     color: AppColors.white,
   );
 }

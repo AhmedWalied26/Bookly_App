@@ -1,4 +1,5 @@
 import 'package:bookly_app/core/utils/app_assets.dart';
+import 'package:bookly_app/core/utils/app_routes.dart';
 import 'package:bookly_app/core/utils/app_strings.dart';
 import 'package:bookly_app/core/utils/app_styles.dart';
 import 'package:bookly_app/presentation/home/feature/widgets/book_best_seller.dart';
@@ -32,7 +33,12 @@ class HomeView extends StatelessWidget {
               CarouselSlider.builder(
                 itemCount: 10,
                 itemBuilder: (context, index, child) {
-                  return BookCard(image: AppAssets.bookImage2);
+                  return InkWell(
+                    onTap: () {
+                      Navigator.pushNamed(context, AppRoutes.bookDetail);
+                    },
+                    child: BookCard(image: AppAssets.bookImage2),
+                  );
                 },
                 options: CarouselOptions(
                   initialPage: 0,
@@ -55,12 +61,17 @@ class HomeView extends StatelessWidget {
                 physics: NeverScrollableScrollPhysics(),
                 itemCount: 10,
                 itemBuilder: (context, index) {
-                  return BookBestSeller(
-                    image: AppAssets.bookImage2,
-                    title: 'Harry Potter and the Goblet of Fire',
-                    author: 'J.K. Rowling',
-                    ratingAvg: 4.8,
-                    ratingCount: 2390,
+                  return InkWell(
+                    onTap: () {
+                      Navigator.pushNamed(context, AppRoutes.bookDetail);
+                    },
+                    child: BookBestSeller(
+                      image: AppAssets.bookImage2,
+                      title: 'Harry Potter and the Goblet of Fire',
+                      author: 'J.K. Rowling',
+                      ratingAvg: 4.8,
+                      ratingCount: 2390,
+                    ),
                   );
                 },
                 separatorBuilder: (context, index) => SizedBox(height: 20),

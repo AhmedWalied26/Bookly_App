@@ -8,6 +8,6 @@ abstract class AppAssets {
   static const String closeIcon = 'assets/icons/close_icon.svg';
   static const String bookImage = 'assets/images/book_image.png';
   static const String bookImage2 = 'assets/images/book_image2.png';
-  static const String icNavSaved = 'assets/icons/nav_saved.svg';
+  static const String likeAlsoImage = 'assets/images/like_also_image.png';
   static const String icNavAudio = 'assets/icons/nav_audio.svg';
 }
